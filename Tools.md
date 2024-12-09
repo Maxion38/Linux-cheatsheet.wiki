@@ -8,7 +8,7 @@
 > -x -> résolution inverse (ip -> nom de domaine) <br>
 Exemple de commandes : 
 dig woodytoys.lab (192.168.0.3)
-dig 192.168.0.3 -x (woodytoys.lab)
+dig -x 192.168.0.3 (woodytoys.lab)
 
 ### Résolutions simple d'un domaine
 * dig woodytoys.lab
