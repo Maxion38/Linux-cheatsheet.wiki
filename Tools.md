@@ -1,0 +1,15 @@
+# Dig
+## Test de résolutions DNS
+
+### Résolutions simple d'un domaine
+* dig woodytoys.lab (nom de domaine -> ip)
+-> donne le soa.woodytoys.lab.
+> @192.168.0.3 -> interroge un serveur DNS spécifique
+> -x -> résolution inverse (ip -> nom de domaine)
+Exemple de commandes : 
+dig woodytoys.lab (192.168.0.3)
+dig 192.168.0.3 -x (woodytoys.lab)
+
+### Résolutions simple d'un domaine
+* dig woodytoys.lab
+-> donne le soa.woodytoys.lab.
