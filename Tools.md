@@ -1,5 +1,4 @@
-# Dig
-## Test de résolutions DNS
+*## Dig
 
 ### Résolutions simple d'un domaine
 * dig woodytoys.lab (nom de domaine -> ip) <br>
