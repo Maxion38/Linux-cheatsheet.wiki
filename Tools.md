@@ -12,3 +12,4 @@
 > permet de spécifier un serveur DNS
 
 ## Nslookup
+### Très similaire à dig
