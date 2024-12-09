@@ -1,7 +1,6 @@
 ## Dig
 ### Test de DNS ou reverse DNS
-* Utilisations / exemples <br>
-dig www.woodytoys.lab 
+- dig www.woodytoys.lab 
 > résolution DNS <br>
 > ip de www (192.168.0.4)
 dig -x 192.168.0.4 
