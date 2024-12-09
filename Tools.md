@@ -1,14 +1,15 @@
-## * Dig
+## Dig
+### Test de DNS ou reverse DNS
+* Utilisations / exemples 
+- dig www.woodytoys.lab 
+> résolution DNS
+> ip de www (192.168.0.4)
+- dig -x 192.168.0.4
+> résolution DNS inverse 
+> adresse de www (www.woodytoys.lab)
+- dig woodytoys.lab
+> ip du soa (192.168.0.3)
+- @192.168.0.3
+> permet de spécifier un serveur DNS
 
-### Résolutions simple d'un domaine
-* dig woodytoys.lab (nom de domaine -> ip) <br>
--> donne le soa.woodytoys.lab.
-> @192.168.0.3 -> interroge un serveur DNS spécifique <br>
-> -x -> résolution inverse (ip -> nom de domaine) <br>
-Exemple de commandes : 
-dig woodytoys.lab (192.168.0.3)
-dig -x 192.168.0.3 (woodytoys.lab)
-
-### Résolutions simple d'un domaine
-* dig woodytoys.lab
--> donne le soa.woodytoys.lab.
+## Nslookup
