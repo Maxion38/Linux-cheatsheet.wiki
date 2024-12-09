@@ -2,10 +2,10 @@
 ### Test de DNS ou reverse DNS
 * Utilisations / exemples 
 - dig www.woodytoys.lab 
-> résolution DNS
+> résolution DNS <br>
 > ip de www (192.168.0.4)
-- dig -x 192.168.0.4
-> résolution DNS inverse 
+- dig -x 192.168.0.4 
+> résolution DNS inverse <br>
 > adresse de www (www.woodytoys.lab)
 - dig woodytoys.lab
 > ip du soa (192.168.0.3)
